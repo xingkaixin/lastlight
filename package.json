@@ -1,0 +1,15 @@
+{
+  "name": "lastlight",
+  "private": true,
+  "packageManager": "pnpm@11.0.1",
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck"
+  },
+  "devDependencies": {
+    "turbo": "^2.6.1",
+    "typescript": "^5.9.3"
+  }
+}

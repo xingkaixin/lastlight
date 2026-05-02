@@ -1,0 +1,1552 @@
+{
+  "assets": {
+    "towers": [
+      {
+        "name": "lighthouse_core",
+        "source": "assets/generated/defense-tower-sheet.png",
+        "path": "assets/sliced/towers/lighthouse_core.png",
+        "rect": [
+          0,
+          0,
+          350,
+          374
+        ],
+        "size": [
+          350,
+          374
+        ],
+        "alpha": true
+      },
+      {
+        "name": "beacon_turret",
+        "source": "assets/generated/defense-tower-sheet.png",
+        "path": "assets/sliced/towers/beacon_turret.png",
+        "rect": [
+          350,
+          0,
+          351,
+          374
+        ],
+        "size": [
+          351,
+          374
+        ],
+        "alpha": true
+      },
+      {
+        "name": "mirror_prism_tower",
+        "source": "assets/generated/defense-tower-sheet.png",
+        "path": "assets/sliced/towers/mirror_prism_tower.png",
+        "rect": [
+          701,
+          0,
+          351,
+          374
+        ],
+        "size": [
+          351,
+          374
+        ],
+        "alpha": true
+      },
+      {
+        "name": "foghorn_shock_tower",
+        "source": "assets/generated/defense-tower-sheet.png",
+        "path": "assets/sliced/towers/foghorn_shock_tower.png",
+        "rect": [
+          1052,
+          0,
+          350,
+          374
+        ],
+        "size": [
+          350,
+          374
+        ],
+        "alpha": true
+      },
+      {
+        "name": "flare_mortar",
+        "source": "assets/generated/defense-tower-sheet.png",
+        "path": "assets/sliced/towers/flare_mortar.png",
+        "rect": [
+          0,
+          374,
+          350,
+          374
+        ],
+        "size": [
+          350,
+          374
+        ],
+        "alpha": true
+      },
+      {
+        "name": "oil_fire_brazier",
+        "source": "assets/generated/defense-tower-sheet.png",
+        "path": "assets/sliced/towers/oil_fire_brazier.png",
+        "rect": [
+          350,
+          374,
+          351,
+          374
+        ],
+        "size": [
+          351,
+          374
+        ],
+        "alpha": true
+      },
+      {
+        "name": "harpoon_ballista",
+        "source": "assets/generated/defense-tower-sheet.png",
+        "path": "assets/sliced/towers/harpoon_ballista.png",
+        "rect": [
+          701,
+          374,
+          351,
+          374
+        ],
+        "size": [
+          351,
+          374
+        ],
+        "alpha": true
+      },
+      {
+        "name": "storm_coil",
+        "source": "assets/generated/defense-tower-sheet.png",
+        "path": "assets/sliced/towers/storm_coil.png",
+        "rect": [
+          1052,
+          374,
+          350,
+          374
+        ],
+        "size": [
+          350,
+          374
+        ],
+        "alpha": true
+      },
+      {
+        "name": "repair_workshop",
+        "source": "assets/generated/defense-tower-sheet.png",
+        "path": "assets/sliced/towers/repair_workshop.png",
+        "rect": [
+          0,
+          748,
+          350,
+          374
+        ],
+        "size": [
+          350,
+          374
+        ],
+        "alpha": true
+      },
+      {
+        "name": "seawall_barricade",
+        "source": "assets/generated/defense-tower-sheet.png",
+        "path": "assets/sliced/towers/seawall_barricade.png",
+        "rect": [
+          350,
+          748,
+          351,
+          374
+        ],
+        "size": [
+          351,
+          374
+        ],
+        "alpha": true
+      },
+      {
+        "name": "lens_amplifier",
+        "source": "assets/generated/defense-tower-sheet.png",
+        "path": "assets/sliced/towers/lens_amplifier.png",
+        "rect": [
+          701,
+          748,
+          351,
+          374
+        ],
+        "size": [
+          351,
+          374
+        ],
+        "alpha": true
+      },
+      {
+        "name": "last_light_altar",
+        "source": "assets/generated/defense-tower-sheet.png",
+        "path": "assets/sliced/towers/last_light_altar.png",
+        "rect": [
+          1052,
+          748,
+          350,
+          374
+        ],
+        "size": [
+          350,
+          374
+        ],
+        "alpha": true
+      }
+    ],
+    "enemies": [
+      {
+        "name": "drowned_scout",
+        "source": "assets/generated/enemy-sprite-sheet.png",
+        "path": "assets/sliced/enemies/drowned_scout.png",
+        "rect": [
+          0,
+          0,
+          314,
+          314
+        ],
+        "size": [
+          314,
+          314
+        ],
+        "alpha": true
+      },
+      {
+        "name": "barnacle_crawler",
+        "source": "assets/generated/enemy-sprite-sheet.png",
+        "path": "assets/sliced/enemies/barnacle_crawler.png",
+        "rect": [
+          314,
+          0,
+          313,
+          314
+        ],
+        "size": [
+          313,
+          314
+        ],
+        "alpha": true
+      },
+      {
+        "name": "kelp_shambler",
+        "source": "assets/generated/enemy-sprite-sheet.png",
+        "path": "assets/sliced/enemies/kelp_shambler.png",
+        "rect": [
+          627,
+          0,
+          313,
+          314
+        ],
+        "size": [
+          313,
+          314
+        ],
+        "alpha": true
+      },
+      {
+        "name": "tide_hound",
+        "source": "assets/generated/enemy-sprite-sheet.png",
+        "path": "assets/sliced/enemies/tide_hound.png",
+        "rect": [
+          940,
+          0,
+          314,
+          314
+        ],
+        "size": [
+          314,
+          314
+        ],
+        "alpha": true
+      },
+      {
+        "name": "lantern_moth_swarm",
+        "source": "assets/generated/enemy-sprite-sheet.png",
+        "path": "assets/sliced/enemies/lantern_moth_swarm.png",
+        "rect": [
+          0,
+          314,
+          314,
+          313
+        ],
+        "size": [
+          314,
+          313
+        ],
+        "alpha": true
+      },
+      {
+        "name": "brine_cultist",
+        "source": "assets/generated/enemy-sprite-sheet.png",
+        "path": "assets/sliced/enemies/brine_cultist.png",
+        "rect": [
+          314,
+          314,
+          313,
+          313
+        ],
+        "size": [
+          313,
+          313
+        ],
+        "alpha": true
+      },
+      {
+        "name": "armored_crab_brute",
+        "source": "assets/generated/enemy-sprite-sheet.png",
+        "path": "assets/sliced/enemies/armored_crab_brute.png",
+        "rect": [
+          627,
+          314,
+          313,
+          313
+        ],
+        "size": [
+          313,
+          313
+        ],
+        "alpha": true
+      },
+      {
+        "name": "fog_wraith",
+        "source": "assets/generated/enemy-sprite-sheet.png",
+        "path": "assets/sliced/enemies/fog_wraith.png",
+        "rect": [
+          940,
+          314,
+          314,
+          313
+        ],
+        "size": [
+          314,
+          313
+        ],
+        "alpha": true
+      },
+      {
+        "name": "shipwreck_revenant",
+        "source": "assets/generated/enemy-sprite-sheet.png",
+        "path": "assets/sliced/enemies/shipwreck_revenant.png",
+        "rect": [
+          0,
+          627,
+          314,
+          313
+        ],
+        "size": [
+          314,
+          313
+        ],
+        "alpha": true
+      },
+      {
+        "name": "abyssal_eel_rider",
+        "source": "assets/generated/enemy-sprite-sheet.png",
+        "path": "assets/sliced/enemies/abyssal_eel_rider.png",
+        "rect": [
+          314,
+          627,
+          313,
+          313
+        ],
+        "size": [
+          313,
+          313
+        ],
+        "alpha": true
+      },
+      {
+        "name": "coral_shieldbearer",
+        "source": "assets/generated/enemy-sprite-sheet.png",
+        "path": "assets/sliced/enemies/coral_shieldbearer.png",
+        "rect": [
+          627,
+          627,
+          313,
+          313
+        ],
+        "size": [
+          313,
+          313
+        ],
+        "alpha": true
+      },
+      {
+        "name": "black_gull_flock",
+        "source": "assets/generated/enemy-sprite-sheet.png",
+        "path": "assets/sliced/enemies/black_gull_flock.png",
+        "rect": [
+          940,
+          627,
+          314,
+          313
+        ],
+        "size": [
+          314,
+          313
+        ],
+        "alpha": true
+      },
+      {
+        "name": "drowned_giant",
+        "source": "assets/generated/enemy-sprite-sheet.png",
+        "path": "assets/sliced/enemies/drowned_giant.png",
+        "rect": [
+          0,
+          940,
+          314,
+          314
+        ],
+        "size": [
+          314,
+          314
+        ],
+        "alpha": true
+      },
+      {
+        "name": "mirror_eyed_siren",
+        "source": "assets/generated/enemy-sprite-sheet.png",
+        "path": "assets/sliced/enemies/mirror_eyed_siren.png",
+        "rect": [
+          314,
+          940,
+          313,
+          314
+        ],
+        "size": [
+          313,
+          314
+        ],
+        "alpha": true
+      },
+      {
+        "name": "storm_jelly",
+        "source": "assets/generated/enemy-sprite-sheet.png",
+        "path": "assets/sliced/enemies/storm_jelly.png",
+        "rect": [
+          627,
+          940,
+          313,
+          314
+        ],
+        "size": [
+          313,
+          314
+        ],
+        "alpha": true
+      },
+      {
+        "name": "leviathan_spawn",
+        "source": "assets/generated/enemy-sprite-sheet.png",
+        "path": "assets/sliced/enemies/leviathan_spawn.png",
+        "rect": [
+          940,
+          940,
+          314,
+          314
+        ],
+        "size": [
+          314,
+          314
+        ],
+        "alpha": true
+      }
+    ],
+    "terrain_props": [
+      {
+        "name": "dry_stone_path",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/dry_stone_path.png",
+        "rect": [
+          0,
+          0,
+          251,
+          314
+        ],
+        "size": [
+          251,
+          314
+        ],
+        "alpha": true
+      },
+      {
+        "name": "wet_stone_path",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/wet_stone_path.png",
+        "rect": [
+          251,
+          0,
+          251,
+          314
+        ],
+        "size": [
+          251,
+          314
+        ],
+        "alpha": true
+      },
+      {
+        "name": "cracked_path",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/cracked_path.png",
+        "rect": [
+          502,
+          0,
+          250,
+          314
+        ],
+        "size": [
+          250,
+          314
+        ],
+        "alpha": true
+      },
+      {
+        "name": "flooded_path",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/flooded_path.png",
+        "rect": [
+          752,
+          0,
+          251,
+          314
+        ],
+        "size": [
+          251,
+          314
+        ],
+        "alpha": true
+      },
+      {
+        "name": "cliff_edge_straight",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/cliff_edge_straight.png",
+        "rect": [
+          1003,
+          0,
+          251,
+          314
+        ],
+        "size": [
+          251,
+          314
+        ],
+        "alpha": true
+      },
+      {
+        "name": "cliff_corner",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/cliff_corner.png",
+        "rect": [
+          0,
+          314,
+          251,
+          313
+        ],
+        "size": [
+          251,
+          313
+        ],
+        "alpha": true
+      },
+      {
+        "name": "seawall_straight",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/seawall_straight.png",
+        "rect": [
+          251,
+          314,
+          251,
+          313
+        ],
+        "size": [
+          251,
+          313
+        ],
+        "alpha": true
+      },
+      {
+        "name": "seawall_corner",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/seawall_corner.png",
+        "rect": [
+          502,
+          314,
+          250,
+          313
+        ],
+        "size": [
+          250,
+          313
+        ],
+        "alpha": true
+      },
+      {
+        "name": "shallow_water",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/shallow_water.png",
+        "rect": [
+          752,
+          314,
+          251,
+          313
+        ],
+        "size": [
+          251,
+          313
+        ],
+        "alpha": true
+      },
+      {
+        "name": "deep_water",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/deep_water.png",
+        "rect": [
+          1003,
+          314,
+          251,
+          313
+        ],
+        "size": [
+          251,
+          313
+        ],
+        "alpha": true
+      },
+      {
+        "name": "ruined_plaza",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/ruined_plaza.png",
+        "rect": [
+          0,
+          627,
+          251,
+          313
+        ],
+        "size": [
+          251,
+          313
+        ],
+        "alpha": true
+      },
+      {
+        "name": "broken_stair",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/broken_stair.png",
+        "rect": [
+          251,
+          627,
+          251,
+          313
+        ],
+        "size": [
+          251,
+          313
+        ],
+        "alpha": true
+      },
+      {
+        "name": "barricade",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/barricade.png",
+        "rect": [
+          502,
+          627,
+          250,
+          313
+        ],
+        "size": [
+          250,
+          313
+        ],
+        "alpha": true
+      },
+      {
+        "name": "lamp_post",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/lamp_post.png",
+        "rect": [
+          752,
+          627,
+          251,
+          313
+        ],
+        "size": [
+          251,
+          313
+        ],
+        "alpha": true
+      },
+      {
+        "name": "signal_cable_pole",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/signal_cable_pole.png",
+        "rect": [
+          1003,
+          627,
+          251,
+          313
+        ],
+        "size": [
+          251,
+          313
+        ],
+        "alpha": true
+      },
+      {
+        "name": "supply_crate",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/supply_crate.png",
+        "rect": [
+          0,
+          940,
+          251,
+          314
+        ],
+        "size": [
+          251,
+          314
+        ],
+        "alpha": true
+      },
+      {
+        "name": "wreck_plank",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/wreck_plank.png",
+        "rect": [
+          251,
+          940,
+          251,
+          314
+        ],
+        "size": [
+          251,
+          314
+        ],
+        "alpha": true
+      },
+      {
+        "name": "anchor",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/anchor.png",
+        "rect": [
+          502,
+          940,
+          250,
+          314
+        ],
+        "size": [
+          250,
+          314
+        ],
+        "alpha": true
+      },
+      {
+        "name": "broken_lens_shard",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/broken_lens_shard.png",
+        "rect": [
+          752,
+          940,
+          251,
+          314
+        ],
+        "size": [
+          251,
+          314
+        ],
+        "alpha": true
+      },
+      {
+        "name": "tide_pool",
+        "source": "assets/generated/terrain-prop-atlas.png",
+        "path": "assets/sliced/terrain_props/tide_pool.png",
+        "rect": [
+          1003,
+          940,
+          251,
+          314
+        ],
+        "size": [
+          251,
+          314
+        ],
+        "alpha": true
+      }
+    ],
+    "ui_icons": [
+      {
+        "name": "light_resource",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/light_resource.png",
+        "rect": [
+          0,
+          0,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "oil_resource",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/oil_resource.png",
+        "rect": [
+          256,
+          0,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "scrap_resource",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/scrap_resource.png",
+        "rect": [
+          512,
+          0,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "lens_shard_resource",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/lens_shard_resource.png",
+        "rect": [
+          768,
+          0,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "population_hope",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/population_hope.png",
+        "rect": [
+          1024,
+          0,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "storm_danger",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/storm_danger.png",
+        "rect": [
+          1280,
+          0,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "build_tower",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/build_tower.png",
+        "rect": [
+          0,
+          256,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "upgrade_tower",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/upgrade_tower.png",
+        "rect": [
+          256,
+          256,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "repair",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/repair.png",
+        "rect": [
+          512,
+          256,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "pause",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/pause.png",
+        "rect": [
+          768,
+          256,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "play",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/play.png",
+        "rect": [
+          1024,
+          256,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "speed_up",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/speed_up.png",
+        "rect": [
+          1280,
+          256,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "wave_incoming",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/wave_incoming.png",
+        "rect": [
+          0,
+          512,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "boss_wave",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/boss_wave.png",
+        "rect": [
+          256,
+          512,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "health",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/health.png",
+        "rect": [
+          512,
+          512,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "shield",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/shield.png",
+        "rect": [
+          768,
+          512,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "range",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/range.png",
+        "rect": [
+          1024,
+          512,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "damage",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/damage.png",
+        "rect": [
+          1280,
+          512,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "slow_effect",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/slow_effect.png",
+        "rect": [
+          0,
+          768,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "burn_effect",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/burn_effect.png",
+        "rect": [
+          256,
+          768,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "shock_effect",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/shock_effect.png",
+        "rect": [
+          512,
+          768,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "fog_reveal",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/fog_reveal.png",
+        "rect": [
+          768,
+          768,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "map_node",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/map_node.png",
+        "rect": [
+          1024,
+          768,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "free_level_unlocked",
+        "source": "assets/generated/ui-icon-atlas.png",
+        "path": "assets/sliced/ui_icons/free_level_unlocked.png",
+        "rect": [
+          1280,
+          768,
+          256,
+          256
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "alpha": true
+      }
+    ],
+    "vfx": [
+      {
+        "name": "lighthouse_beam_cone",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/lighthouse_beam_cone.png",
+        "rect": [
+          0,
+          0,
+          307,
+          256
+        ],
+        "size": [
+          307,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "focused_lens_ray",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/focused_lens_ray.png",
+        "rect": [
+          307,
+          0,
+          307,
+          256
+        ],
+        "size": [
+          307,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "flare_explosion",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/flare_explosion.png",
+        "rect": [
+          614,
+          0,
+          308,
+          256
+        ],
+        "size": [
+          308,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "oil_fire_burst",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/oil_fire_burst.png",
+        "rect": [
+          922,
+          0,
+          307,
+          256
+        ],
+        "size": [
+          307,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "burning_ground_patch",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/burning_ground_patch.png",
+        "rect": [
+          1229,
+          0,
+          307,
+          256
+        ],
+        "size": [
+          307,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "electric_storm_arc",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/electric_storm_arc.png",
+        "rect": [
+          0,
+          256,
+          307,
+          256
+        ],
+        "size": [
+          307,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "shock_impact_ring",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/shock_impact_ring.png",
+        "rect": [
+          307,
+          256,
+          307,
+          256
+        ],
+        "size": [
+          307,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "fog_reveal_pulse",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/fog_reveal_pulse.png",
+        "rect": [
+          614,
+          256,
+          308,
+          256
+        ],
+        "size": [
+          308,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "sonar_ripple",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/sonar_ripple.png",
+        "rect": [
+          922,
+          256,
+          307,
+          256
+        ],
+        "size": [
+          307,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "harpoon_projectile",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/harpoon_projectile.png",
+        "rect": [
+          1229,
+          256,
+          307,
+          256
+        ],
+        "size": [
+          307,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "lens_shard_projectile",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/lens_shard_projectile.png",
+        "rect": [
+          0,
+          512,
+          307,
+          256
+        ],
+        "size": [
+          307,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "repair_spark",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/repair_spark.png",
+        "rect": [
+          307,
+          512,
+          307,
+          256
+        ],
+        "size": [
+          307,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "shield_dome",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/shield_dome.png",
+        "rect": [
+          614,
+          512,
+          308,
+          256
+        ],
+        "size": [
+          308,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "wave_splash_impact",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/wave_splash_impact.png",
+        "rect": [
+          922,
+          512,
+          307,
+          256
+        ],
+        "size": [
+          307,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "enemy_spawn_mist",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/enemy_spawn_mist.png",
+        "rect": [
+          1229,
+          512,
+          307,
+          256
+        ],
+        "size": [
+          307,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "boss_warning_aura",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/boss_warning_aura.png",
+        "rect": [
+          0,
+          768,
+          307,
+          256
+        ],
+        "size": [
+          307,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "slow_frost_burst",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/slow_frost_burst.png",
+        "rect": [
+          307,
+          768,
+          307,
+          256
+        ],
+        "size": [
+          307,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "beacon_placement_glow",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/beacon_placement_glow.png",
+        "rect": [
+          614,
+          768,
+          308,
+          256
+        ],
+        "size": [
+          308,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "tower_upgrade_burst",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/tower_upgrade_burst.png",
+        "rect": [
+          922,
+          768,
+          307,
+          256
+        ],
+        "size": [
+          307,
+          256
+        ],
+        "alpha": true
+      },
+      {
+        "name": "last_stand_radiant_pulse",
+        "source": "assets/generated/vfx-projectile-atlas.png",
+        "path": "assets/sliced/vfx/last_stand_radiant_pulse.png",
+        "rect": [
+          1229,
+          768,
+          307,
+          256
+        ],
+        "size": [
+          307,
+          256
+        ],
+        "alpha": true
+      }
+    ],
+    "environment": [
+      {
+        "name": "distant_ruined_skyline",
+        "source": "assets/generated/environment-parallax-sheet.png",
+        "path": "assets/sliced/environment/distant_ruined_skyline.png",
+        "rect": [
+          0,
+          0,
+          1536,
+          256
+        ],
+        "size": [
+          1536,
+          256
+        ],
+        "alpha": false
+      },
+      {
+        "name": "storm_sea_and_cliffs",
+        "source": "assets/generated/environment-parallax-sheet.png",
+        "path": "assets/sliced/environment/storm_sea_and_cliffs.png",
+        "rect": [
+          0,
+          256,
+          1536,
+          256
+        ],
+        "size": [
+          1536,
+          256
+        ],
+        "alpha": false
+      },
+      {
+        "name": "fortress_walls_and_causeway",
+        "source": "assets/generated/environment-parallax-sheet.png",
+        "path": "assets/sliced/environment/fortress_walls_and_causeway.png",
+        "rect": [
+          0,
+          512,
+          1536,
+          256
+        ],
+        "size": [
+          1536,
+          256
+        ],
+        "alpha": false
+      },
+      {
+        "name": "foreground_rocks_and_debris",
+        "source": "assets/generated/environment-parallax-sheet.png",
+        "path": "assets/sliced/environment/foreground_rocks_and_debris.png",
+        "rect": [
+          0,
+          768,
+          1536,
+          256
+        ],
+        "size": [
+          1536,
+          256
+        ],
+        "alpha": false
+      }
+    ]
+  }
+}
